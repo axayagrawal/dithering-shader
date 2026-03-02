@@ -1,0 +1,17 @@
+{
+  "library": {
+    "name": "Dithering Shader",
+    "components": [
+      "./src/**/*.webflow.@(js|jsx|mjs|ts|tsx)"
+    ],
+    "description": "",
+    "id": "dithering-shader"
+  },
+  "telemetry": {
+    "global": {
+      "allowTelemetry": false,
+      "lastPrompted": 1772445232931,
+      "version": "1.12.2"
+    }
+  }
+}
